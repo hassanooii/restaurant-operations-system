@@ -1,0 +1,9 @@
+*.hi
+*.o
+dist-newstyle/
+.stack-work/
+.vscode/
+.idea/
+.DS_Store
+/reservations.csv
+/shopping.csv
