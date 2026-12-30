@@ -1,4 +1,4 @@
-:- consult('../prolog/demo.pl').
+:- consult('demo.pl').
 check :-
     Days = [day(15,2),day(16,2)],
     once(schedule_all_reservations(Days, S)),
